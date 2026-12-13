@@ -1,4 +1,6 @@
 # **DataCamp**
+
+This is a fork of [Azmine Toushik Wasi’s DataCamp collection](https://github.com/azminewasi/DataCamp-Courses-MegaCollection). It contains their course notes, exercises, and certificates; the work and completion records below belong to the original author.
 ### **Azmine Toushik Wasi**
 
 ---
